@@ -1,10 +1,10 @@
 ## Summary
 
-<!-- Describe what this PR changes and why. -->
+<!-- What does this PR change? -->
 
 ## Related issue
 
-<!-- Link the issue. Example: Closes #12 or MTT-12 -->
+<!-- Closes #12 / N/A -->
 
 ## Change type
 
@@ -12,23 +12,20 @@
 - [ ] Bug fix
 - [ ] Documentation
 - [ ] Refactor
-- [ ] Maintenance / tooling
+- [ ] Maintenance
 
-## Implementation details
+## Changes
 
-<!-- List the key changes. -->
+<!-- Briefly list the main changes. -->
 
 ## Testing
-
-<!-- Describe checks/tests performed and their results. -->
 
 - [ ] Tested locally
 - [ ] Automated checks pass
 
 ## Checklist
 
-- [ ] I reviewed my own changes.
-- [ ] My changes follow the project guidelines.
-- [ ] I updated documentation where needed.
-- [ ] No secrets or unrelated files are included.
-- [ ] I linked the related issue.
+- [ ] Reviewed my changes
+- [ ] Followed project guidelines
+- [ ] Updated documentation if needed
+- [ ] No secrets or unrelated files included
